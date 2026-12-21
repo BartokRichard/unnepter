@@ -1,0 +1,14 @@
+{
+  "name": "unnepter",
+  "version": "1.0.0",
+  "description": "Arrange a seating plan and print matching place cards.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node scripts/check.mjs"
+  }
+}
