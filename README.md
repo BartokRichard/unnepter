@@ -1,3 +1,5 @@
+<a href="https://codenest-studio.pages.dev/?demo=seating"><img src="cover.svg" width="100%" alt="ÜnnepTér – open the browser demo"></a>
+
 # ÜnnepTér
 
 Arrange a seating plan and print matching place cards.
